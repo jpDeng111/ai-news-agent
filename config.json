@@ -1,0 +1,22 @@
+{
+  "feeds": [
+    "https://hnrss.org/frontpage",
+    "https://feeds.arstechnica.com/arstechnica/technology-lab",
+    "https://www.theverge.com/rss/index.xml"
+  ],
+  "interests": ["AI", "programming", "startups", "technology"],
+  "schedule": "0 9 * * *",
+  "maxArticles": 10,
+  "email": {
+    "to": "user@example.com",
+    "from": "AI News Agent <news@example.com>",
+    "smtp": {
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "user": "",
+      "pass": ""
+    }
+  },
+  "qwenApiKey": "sk-your-api-key-here"
+}
